@@ -1,0 +1,25 @@
+# 系统临时文件
+Thumbs.db
+.DS_Store
+
+# Keil / MDK 编译中间文件
+*.o
+*.d
+*.crf
+*.lst
+*.lnp
+*.map
+*.axf
+*.htm
+*.build_log.htm
+*.dep
+*.sct
+
+# Keil / 调试器本机配置
+*.uvoptx
+*.uvguix.*
+JLinkLog.txt
+JLinkSettings.ini
+
+# 本地演示视频不公开
+6.作品使用讲解视频/
